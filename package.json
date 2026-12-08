@@ -14,14 +14,14 @@
     "check:eslint": "eslint ."
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "cspell": "^10.5.1",
+    "@types/node": "^26.6.11",
+    "cspell": "^10.7.0",
     "eslint": "^9.39.5",
     "eslint-config-airbnb-extended": "^3.3.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-jsdoc": "^65.4.10",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1",
-    "wrangler": "4.164.0"
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-jsdoc": "^65.7.4",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "wrangler": "4.171.1"
   }
 }
